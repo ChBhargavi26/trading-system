@@ -1,1 +1,2 @@
 - Used AI to choose the problem and write starter code.
+- AI suggested st.line_chart, which Windows Application Control blocked on my PC. Switched to Matplotlib.
