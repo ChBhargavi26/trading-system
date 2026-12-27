@@ -1,0 +1,26 @@
+
+Monthly returns (%):
+2026-01   -0.23
+2026-02   -0.39
+2026-03    0.04
+2026-04    0.00
+2026-05    0.00
+2026-06    0.00
+2026-07    0.00
+2026-08    0.00
+2026-09    0.00
+2026-10    0.00
+2026-11    0.00
+2026-12   -0.52
+
+Yearly returns (%):
+2026   -1.09
+
+Total return: -1.09%
+Buy and hold (100% invested, no costs): -2.59%
+Largest drawdown: -1.24%
+Months meeting target: 0 of 12
+Trading halted: False
+Trades: 3
+Win rate: 0.00%
+Worst trade: -513

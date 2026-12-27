@@ -1,14 +1,4 @@
 entry_date,entry,shares,paid,entry_reason,exit_date,exit,exit_reason,profit
-2020-10-26,146.1999969482422,131,19171.351799819946,"score 2: trend=1, momentum=1, volume=0, volatility=1, buyer_strength=-1",2020-10-26,138.88999710083007,stop loss,-994.9567692314158
-2020-10-27,109.5,173,18962.443499999998,"score 2: trend=1, momentum=1, volume=0, volatility=1, buyer_strength=-1",2020-11-17,154.8800048828125,monthly target reached,7805.003103881838
-2020-12-02,154.0,133,20502.481999999996,"score 2: trend=1, momentum=1, volume=0, volatility=1, buyer_strength=-1",2020-12-02,146.29999999999998,stop loss,-1064.0398999999998
-2020-12-03,141.22999572753906,143,20216.085278427123,"score 2: trend=1, momentum=1, volume=0, volatility=1, buyer_strength=-1",2020-12-22,134.1684959411621,stop loss,-1049.1764537605304
-2021-01-20,155.4199981689453,129,20069.228943557737,"score 3: trend=1, momentum=1, volume=1, volatility=1, buyer_strength=-1",2021-01-27,147.64899826049805,stop loss,-1041.5548887290934
-2021-04-29,161.13999938964844,123,19840.040144851682,"score 2: trend=1, momentum=1, volume=0, volatility=1, buyer_strength=-1",2021-05-05,153.082999420166,stop loss,-1029.6604250999444
-2021-05-07,159.39999389648438,123,19625.805448516843,"score 2: trend=1, momentum=1, volume=0, volatility=1, buyer_strength=-1",2021-05-26,151.42999420166015,stop loss,-1018.5420509994474
-2021-05-27,170.0,114,19399.379999999997,"score 2: trend=1, momentum=1, volume=0, volatility=1, buyer_strength=-1",2021-05-31,161.5,stop loss,-1006.7909999999974
-2021-06-01,179.0,108,19351.332,"score 3: trend=1, momentum=1, volume=1, volatility=1, buyer_strength=-1",2021-06-01,170.04999999999998,stop loss,-1004.2973999999995
-2021-06-02,166.75,114,19028.509499999996,"score 3: trend=1, momentum=1, volume=1, volatility=1, buyer_strength=-1",2021-07-16,158.4125,stop loss,-987.5435249999973
-2021-07-19,174.94000244140625,108,18912.413783935546,"score 2: trend=1, momentum=1, volume=0, volatility=1, buyer_strength=-1",2021-07-23,166.19300231933593,stop loss,-981.5183776977537
-2021-07-26,174.83999633789062,107,18726.58748776245,"score 2: trend=1, momentum=1, volume=0, volatility=1, buyer_strength=-1",2021-07-30,166.09799652099608,stop loss,-971.8743456436132
-2021-08-02,174.69000244140625,106,18535.65739904785,"score 2: trend=1, momentum=1, volume=0, volatility=1, buyer_strength=-1",2021-08-03,165.95550231933592,stop loss,-961.9654364440903
+2026-01-02,294.9100036621094,65,19188.319388275144,"score 4: trend=1, momentum=1, volume=0, volatility=1, buyer_strength=1",2026-01-12,291.989990234375,"score -3: trend=1, momentum=-1, volume=-1, volatility=-1, buyer_strength=-1",-227.94937240600484
+2026-02-18,291.0,65,18933.914999999997,"score 2: trend=1, momentum=1, volume=0, volatility=-1, buyer_strength=1",2026-03-02,286.25,"score -3: trend=1, momentum=-1, volume=-1, volatility=-1, buyer_strength=-1",-346.27124999999796
+2026-12-14,295.9599914550781,64,18960.380892578123,"score 2: trend=1, momentum=1, volume=0, volatility=-1, buyer_strength=1",2026-12-24,288.5299987792969,end of test,-512.9268906249999
